@@ -1,28 +1,28 @@
-# Olá! Eu sou o Ian Araújo 👋
+# Ian Araújo
 
-Estudante de **Engenharia da Computação** na **UFRPE** (Universidade Federal Rural de Pernambuco).
-Gosto de entender como as coisas funcionam por dentro e de transformar isso em código.
+Estudante de Bacharelado em **Engenharia da Computação** na **Universidade Federal Rural de Pernambuco (UFRPE)**.
 
-## 🧑‍💻 Sobre mim
+## Sobre
 
-- 🎓 Bacharelado em Engenharia da Computação — UFRPE
-- 📚 Atualmente estudando **Programação Orientada a Objetos em Java** e **bancos de dados com MySQL/JDBC**
-- 🤝 Desenvolvendo em equipe o **Sistema-Loja**, um sistema de loja com controle de estoque
-- 🌱 Próximos passos: aprofundar em estruturas de dados, SQL e boas práticas de projeto
+- Formação em andamento em Engenharia da Computação, com foco em desenvolvimento de software
+- Experiência acadêmica com programação orientada a objetos em Java, persistência de dados com MySQL/JDBC e programação em C
+- Desenvolvimento em equipe com versionamento em Git e GitHub
 
-## 🛠️ Tecnologias
+## Tecnologias
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![JDBC](https://img.shields.io/badge/JDBC-5382A1?style=for-the-badge&logo=openjdk&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![JDBC](https://img.shields.io/badge/JDBC-5382A1?style=flat-square&logo=openjdk&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
-## 🚀 Projeto em destaque
+## Projetos
 
-### [Sistema-Loja](https://github.com/ProjP2/Sistema-Loja)
-Sistema de loja com controle de estoque, em console, feito em **Java + MySQL** para a disciplina de Programação 2.
-Projeto em equipe com Arthur Fernandes e Antônio Alves.
+| Projeto | Tecnologias |
+| --- | --- |
+| [Sistema-Loja](https://github.com/ProjP2/Sistema-Loja) | Java · MySQL · JDBC |
 
-**Minha parte:** camada de acesso a dados das vendas (`VendaDAO`, `ItemVendaDAO`) e o menu de consultas de vendas por cliente e por período (`MenuConsultas`).
+## Contato
+
+[![E-mail](https://img.shields.io/badge/E--mail-ian.araujosilva%40ufrpe.br-0F4C81?style=flat-square)](mailto:ian.araujosilva@ufrpe.br)
