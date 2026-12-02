@@ -26,9 +26,3 @@ Sistema de loja com controle de estoque, em console, feito em **Java + MySQL** p
 Projeto em equipe com Arthur Fernandes e Antônio Alves.
 
 **Minha parte:** camada de acesso a dados das vendas (`VendaDAO`, `ItemVendaDAO`) e o menu de consultas de vendas por cliente e por período (`MenuConsultas`).
-
-## 📊 Estatísticas
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ian-Araujo-Silva&show_icons=true&count_private=true&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub de Ian Araújo" />
-</p>
